@@ -9,6 +9,7 @@
 # Modules
  * Each module should have a corresponding signature (`.rei`) file if there are any top-level local definitions.
  * Local definitions should be fully type annotated.
+ * Use `open` sparingly, and as narrowly as possible. Prefer using type annotations so that type inference can discover which constructor you mean from context.
 
 # Expressions
  * Make sure you are using the preferred variable prefix for the type of the variable, if it is listed on the type definition (see above).
