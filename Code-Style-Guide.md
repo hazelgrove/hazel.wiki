@@ -10,3 +10,7 @@
  * Each module should have a corresponding signature (`.rei`) file if there are any top-level local definitions.
  * Local definitions should be fully type annotated.
 
+# Expressions
+ * Make sure you are using the preferred variable prefix for the type of the variable, if it is listed on the type definition.
+ * Prefer numeric suffixes for different values of the same type in the same scope, e.g. `e1`, `e2`, `e3`.
+ * When working with something that has functional state, use the same variable name every time the state updates. For example, use `u_gen` for all `MetaVarGen.t` values rather than `u_gen`, `u_gen'`, etc. This ensures that you do not accidentally use a stale state.
