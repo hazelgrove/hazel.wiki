@@ -14,3 +14,6 @@ If you need to push code that does not meet that standard, you can create a bran
  * Comment out code that doesn't work (only if the other strategies aren't suitable).
 
 When touching definitions that have many clients, talk to the people maintaining or working on that code so that they are aware of, and can provide feedback on, your change.
+
+## Before your first push
+For first-time contributors, we're going to ask you to make your changes in your own branch. One of the core contributors will help you with regular code review until the code is ready to be pushed to `dev`. That event also signifies that we are comfortable with you continuing your work in `dev` following the guidelines above -- congratulations!
