@@ -1,4 +1,4 @@
-We are going to experiment with a single branch that everyone pushes to, rather than multiple feature branches, at least for the next few months while there are a lot of major refactorings and code changes going on. To make this work, we need to be disciplined about how we approach code changes.
+We are going to experiment with a single `dev` branch that everyone pushes to, rather than multiple feature branches, at least for the next few months while there are a lot of major refactorings and code changes going on. To make this work, we need to be disciplined about how we approach code changes.
 
 ## Before you commit
 * The first line of your commit message should be of the form `[project-name] one line description of change`. 
