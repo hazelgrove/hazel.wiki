@@ -10,7 +10,7 @@ Every time you push to `dev`, the code MUST compile and you MUST NOT break exist
 
 If you need to push code that does not yet meet that standard, you can create a branch, but these branches should be as short lived as possible -- you should plan your changes so that you can push to `dev` regularly. Strategies include: 
 
- * When you need to change the type signature of a function, change all of its uses BEFORE changing a function body.
+ * When you need to change the type signature of a function, change all of its uses BEFORE changing the function body.
  * When you add a new case to a datatype, add all the new case rules with `failwith("unimplemented")` before implementing them.
  * Add "feature flags" (boolean conditionals or conditional compilation flags) for when you're replacing existing functionality until the new version is completely finished.
  * Comment out code that doesn't work (only if the other strategies aren't suitable).
