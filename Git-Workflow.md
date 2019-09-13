@@ -4,7 +4,7 @@ We are going to experiment with a single branch that everyone pushes to, rather 
 The first line of commit messages should be of the form `[project-name] one line description of change`. If it is a code cleanup commit, then the project name is `cleanup`.
 
 ## Before you push
-Every time you push to `dev`, the code MUST compile and you MUST NOT break existing functionality.
+Every time you push to `dev`, the code MUST compile and you MUST NOT break existing functionality. The feature you are working on need not, however, be completely working yet.
 
 If you need to push code that does not meet that standard, you can create a branch, but these should be short lived -- you should plan your changes so that you can push to `dev` regularly. Strategies include: 
 
