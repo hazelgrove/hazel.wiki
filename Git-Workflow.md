@@ -6,7 +6,9 @@ This system requires some discipline in order to work reasonably. You should aim
 Create a new branch off of `dev` with your project name. Push your branch to GitHub and open a pull request from your branch into `dev`. The pull request provides a convenient place for other contributors to monitor and provide early feedback on your code.
 
 ## When you get back to work
-Pull the latest changes on `dev` from GitHub and merge them into your branch. Do **not** rebase onto `dev` -- rebasing deletes your existing commits and replaces them with new ones, which screws with any existing feedback on your pull request. Prioritize resolving merge conflicts.
+Pull the latest changes on `dev` from GitHub and merge them into your branch. Prioritize resolving merge conflicts.
+
+Do **not** rebase onto `dev` -- rebasing deletes your existing commits and replaces them with new ones, which screws with any existing feedback on your pull request.
 
 ## Before you commit to your branch
 Make sure you have followed the [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide).
