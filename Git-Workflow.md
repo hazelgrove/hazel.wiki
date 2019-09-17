@@ -1,25 +1,25 @@
-We are going to experiment with a single `dev` branch that everyone pushes to, rather than multiple feature branches, at least for the next few months while there are a lot of major refactorings and code changes going on. To make this work, we need to be disciplined about how we approach code changes.
+The Hazel codebase is undergoing multiple concurrent large refactorings. To mitigate the pain of large merge conflicts, we adopt a Git workflow of feature branches combined with frequent merges from and into `dev`, our central development branch. Frequent synchronization with `dev` will help keep other contributors up-to-date on your code changes that may overlap or unintentionally interact with theirs (unavoidable given how large each refactoring is) and help minimize wasted effort due to outdated assumptions (e.g. someone writes a ton of code using a datatype that you had refactored but not yet merged into `dev`).
 
-## Before you commit
-* The first line of your commit message should be of the form `[project-name] one line description of change`. 
-  * If it is a code cleanup commit, then the project name is `cleanup`.
-* Make sure you have followed the [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide).
+This system requires some discipline in order to work reasonably. You should aim to synchronize your branch with `dev` not only frequently, but also such that `dev` can **always build** with **no regressions in functionality**. Your feature does not need to be complete to be merged into `dev`.
 
-## Before you push
-Every time you push to `dev`, the code MUST compile and you MUST NOT break existing functionality. The feature you are working on need not, however, be completely working yet.
+## Starting a project
+Create a new branch off of `dev` with your project name. Push your branch to GitHub and open a pull request from your branch into `dev`. The pull request provides a convenient place for other contributors to monitor and provide early feedback on your code.
 
-If you need to push code that does not yet meet that standard, you can create a branch, but these branches should be as short lived as possible -- you should plan your changes so that you can push to `dev` regularly. Strategies include: 
+## When you get back to work
+Pull the latest changes on `dev` from GitHub and merge them into your branch. Do **not** rebase onto `dev` -- rebasing deletes your existing commits and replaces them with new ones, which screws with any existing feedback on your pull request. Prioritize resolving merge conflicts.
 
- * When you need to change the type signature of a function, change all of its uses BEFORE changing the function body.
- * When you add a new case to a datatype, add all the new case rules with `failwith("unimplemented")` before implementing them.
- * Add "feature flags" (boolean conditionals or conditional compilation flags) for when you're replacing existing functionality until the new version is completely finished.
- * Comment out code that doesn't work (only if the other strategies aren't suitable).
+## Before you commit to your branch
+Make sure you have followed the [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide).
 
-When touching definitions that have many clients, talk to the people maintaining or working on that code so that they are aware of, and can provide feedback on, your change.
+## After you commit to your branch
+Consider whether you could merge your latest changes into `dev`. If not, prioritize getting your branch into a state suitable for merging into `dev`.
 
-## Before your first push
-For first-time contributors, don't follow the process above right away. Instead, we're going to ask you to make your changes in your own branch. One of the core contributors will help you with regular code review until the code is ready to be pushed to `dev`. 
-
-That event also signifies that we are comfortable with you continuing your work in `dev` following the guidelines above -- congratulations! 
-
-We will also of course continue to help you with your project after that point. You can always do a pull request rather than directly commit to `dev` if you are unsure whether you have met the standard above.
+It's easy to let merges into `dev` blow up in size in the name of preserving build and functionality. Mitigation strategies include:
+* Frequently pull and merge latest changes on `dev` into your branch (e.g. every time you get back to work). Prioritize resolving merge conflicts.
+* If you discover in the course of implementing your feature that you need to perform a supporting but inessential refactor to some existing datatype or signature
+    1. stash your current changes that depend on the refactor
+    2. perform the refactor, commit and merge to `dev`
+    3. unstash your changes and proceed
+* If you add a new variant to a datatype, first commit and merge to `dev` a set of changes that adds the variant to all relevant case expressions with `failwith("unimplemented")` before you being commit any actual implementation.
+* If you are aware that your changes may lead to difficult-to-resolve merge conflicts with the changes of another contributor, reach out to that person directly and communicate about how you may better synchronize your work.
+* Comment out code that doesn't work (only if the other strategies aren't suitable).
