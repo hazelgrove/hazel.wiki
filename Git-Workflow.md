@@ -17,7 +17,6 @@ Make sure you have followed the [Code Style Guide](https://github.com/hazelgrove
 Consider whether you could merge your latest changes into `dev`. If not, prioritize getting your branch into a state suitable for merging into `dev`.
 
 It's easy to let merges into `dev` blow up in size in the name of preserving build and functionality. Mitigation strategies include:
-* Frequently pull and merge latest changes on `dev` into your branch (e.g. every time you get back to work). Prioritize resolving merge conflicts.
 * If you discover in the course of implementing your feature that you need to perform a supporting but inessential refactor to some existing datatype or signature
     1. stash your current changes that depend on the refactor
     2. perform the refactor, commit and merge to `dev`
