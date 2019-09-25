@@ -1,6 +1,9 @@
 # Warnings
  * Don't leave any warnings. If necessary, you can suppress a warning by putting the `[@warning "-#"]` annotation narrowly on the node generating the warning, where `#` is the warning code. Leave an explanation for why that annotation is necessary when you do so.
 
+# Functions
+ * Only use the anonymous argument form (`fun | pat => exp ...`) when there is exactly one input to the function. 
+
 # Type Definitions
  * Each type should have its own module, even if it is small.
  * Whenever possible, place `[@deriving sexp]` on type definitions, which will [automatically derive sexp serializers](https://github.com/janestreet/ppx_sexp_conv). This will generally require an `open Sexplib.Std` at the top of your module to open the standard sexp serializers for base types like `string` and `int`.
