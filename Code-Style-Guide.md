@@ -2,7 +2,7 @@
  * Don't leave any warnings. If necessary, you can suppress a warning by putting the `[@warning "-#"]` annotation narrowly on the node generating the warning, where `#` is the warning code. Leave an explanation for why that annotation is necessary when you do so.
 
 # Functions
- * Only use the anonymous argument form (`fun | pat => exp ...`) when there is exactly one input to the function. 
+ * Only use the anonymous argument form (`fun | pat => exp ...`) when there is exactly one input to the function. Otherwise, name all of the arguments and then `switch` on the intended argument, even if it happens to be the last one in the argument list.
 
 # Type Definitions
  * Each type should have its own module, even if it is small.
