@@ -1,6 +1,7 @@
 # Why FP?
 
 - Simon Peyton-Jones (Haskell designer): "when the limestone of imperative program has worn away, the granite of functional programming will be revealed underneath!" [[video]](https://www.youtube.com/watch?v=SqWDAo1Jnyc&feature=youtu.be)
+- Startup experience report on using Elm: https://blogg.bekk.no/using-elm-at-vy-e028b11179eb
 
 # Why static types?
 
