@@ -13,6 +13,7 @@ This page is for keeping track of small cleanup tasks that need to be done to th
 * Simplify "Skel" parsers
   * Use shunting yard algorithm?
   * Good starter project?
+  * Move into own folder?
 * Eliminate need for serialization?
 * `[@deriving show]`?
 * `Monad.re` is unused?
