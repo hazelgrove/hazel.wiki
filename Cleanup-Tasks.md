@@ -12,6 +12,7 @@ This page is for keeping track of small cleanup tasks that need to be done to th
 * Commented `action_input_button` in `ActionPanel.re`
 * Simplify "Skel" parsers
   * Use shunting yard algorithm?
+  * Good starter project?
 * Eliminate need for serialization?
 * `[@deriving show]`?
 * `Monad.re` is unused?
