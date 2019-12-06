@@ -19,7 +19,7 @@ This page is for keeping track of small cleanup tasks that need to be done to th
 
 * Flaten-away `hazelcore/semantics` and `hazelweb/gui`
 
-Large files to consider refactoring or breaking up (with line count):
+Large files to consider refactoring or breaking up (with line count) (use submodules and then include them):
 - 1268 src/hazelcore/semantics/ZExp.re
 - 1788 src/hazelcore/semantics/CursorInfo.re
 - 1824 src/hazelweb/gui/CursorIndicators.re
