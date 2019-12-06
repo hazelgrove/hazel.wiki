@@ -10,6 +10,7 @@
  * List the preferred variable prefixes with a comment of the form `/* Variable: <preferred> */` before the type definition.
 
 # Modules
+ * Each module should have its own `.re` file.
  * Each module should have a corresponding signature (`.rei`) file if there are any top-level local definitions.
  * Local definitions should be fully type annotated.
  * Use `open` sparingly, and as narrowly as possible. Prefer using type annotations so that type inference can discover which constructor you mean from context.
