@@ -14,7 +14,6 @@ This page is for keeping track of small cleanup tasks that need to be done to th
   * Use shunting yard algorithm?
   * Good starter project?
   * Move into own folder?
-* Eliminate need for serialization?
 * `[@deriving show]`?
 * `Monad.re` is unused?
 * `Deserialized.block_of_string` is unused.  Delete it?
