@@ -16,6 +16,8 @@ This page is for keeping track of small cleanup tasks that need to be done to th
 * `Monad.re` is unused?
 * `Deserialized.block_of_string` is unused.  Delete it?
 
+* Flaten-away `hazelcore/semantics` and `hazelweb/gui`
+
 Large files to consider refactoring or breaking up (with line count):
 - 1268 src/hazelcore/semantics/ZExp.re
 - 1788 src/hazelcore/semantics/CursorInfo.re
