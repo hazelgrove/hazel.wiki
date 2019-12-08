@@ -7,7 +7,7 @@ This page is for keeping track of small cleanup tasks that need to be done to th
 * Delete or make compile `Helper.re`
 * Split modules in `GeneralUtil.re` into separate files
 * In `SvgShapes.re`, "get svg stuff working with incr_dom"
-* In `master` branch, rename "Danger Zone" to "Use Development Version" or something.
+* In `master` branch, rename "Danger Zone" to "Use the Unstable Development Version" or something.
 * Ensure all links are `https` instead of `http`.  The "Danger Zone" link doesn't for some reason.
 * Commented `action_input_button` in `ActionPanel.re`
 * Simplify "Skel" parsers
