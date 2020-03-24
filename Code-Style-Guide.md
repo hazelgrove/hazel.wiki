@@ -19,3 +19,6 @@
  * Make sure you are using the preferred variable prefix for the type of the variable, if it is listed on the type definition (see above).
  * Prefer numeric suffixes for different values of the same type in the same scope, e.g. `e1`, `e2`, `e3`, rather than `e`, `e'`,`e''`.
  * When working with something that has functional state, use the same variable name every time the state updates. For example, use `u_gen` for all `MetaVarGen.t` values rather than `u_gen`, `u_gen'`, etc. This ensures that you do not accidentally use a stale state.
+
+# Patterns
+ * Don't put `_` wildcards at the end of patterns. This makes it difficult for the exhaustiveness checker to help us see where we need to add new cases when we add a new constructor to the datatype. Use multiple partial matches, like `(Sum(_, _), _)` instead.
