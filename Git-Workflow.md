@@ -13,6 +13,12 @@ Do **not** rebase onto `dev` -- rebasing deletes your existing commits and repla
 ## Before you commit to your branch
 Make sure you have followed the [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide).
 
+Any commits into dev should have a tag on the commit message, e.g. `[cleanup] created signature file`. The tag should either be the branch name for the project that was squashed-and-merged into dev, or one of the following:
+* `[build]` -- build system tweaks
+* `[cleanup]` -- code cleanup tasks
+
+If none of those make sense, ask on Slack and we can possibly add new tags.
+
 ## After you commit to your branch
 Consider whether you could merge your latest changes into `dev`. If not, prioritize getting your branch into a state suitable for merging into `dev`.
 
