@@ -4,3 +4,4 @@
 * [Complete and Easy Bidirectional Typechecking for Higher-Rank Polymorphism](https://arxiv.org/pdf/1306.6032.pdf), Dunfield et al., ICFP 2013
 * [Consistent Subtyping for All](https://i.cs.hku.hk/~bruno/papers/gradual-esop18.pdf), Xie et al., ESOP 2018
 * [Gradual System F](https://arxiv.org/pdf/1807.04596.pdf), Labrada, Toro, Tanter, 2020 ~~[Gradual Parametricity, Revisited](https://dl.acm.org/citation.cfm?id=3290330), Toro et al., POPL 2019~~
+* [Polymorphic Gradual Typing with Holes](http://jssst.or.jp/files/user/taikai/2020/PPL/ppl3-4.pdf)
