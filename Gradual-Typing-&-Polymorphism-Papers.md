@@ -18,6 +18,8 @@ This paper shows a declarative and algorithmic higher-rank predicative polymorph
 
 This paper extends the original Gradual Typing for Functional Languages paper with support for polymorphic subtyping and subsumes the original definition -- note this is an "implicitly polymorphic" system not an explicit one as described above. Proves that the new calculus satisfies all static aspects of the refined criteria for gradual typing. Provides a bidirectional system ala Complete and Easy above: Differs in (1) Adds unknown type \star, (2) Matching judgement, (3) Gradual inference only produces static types. This paper only really thinks about the statics. New consistent subtyping relation is built from consistency and subtyping orthogonally: Solve by doing subtype, consistency, subtype. Relates consistent subtyping to alternative approaches in other papers: Static subtyping, precision. Dynamic part of the gradual guarantee is still in question. 
 
+* [Consistent Subtyping for All](https://people.cs.kuleuven.be/~tom.schrijvers/portfolio/toplas2019.html), Xie et al, TOPLAS 2019
+
 * [Gradual System F](https://arxiv.org/pdf/1807.04596.pdf), Labrada, Toro, Tanter, 2020 ~~[Gradual Parametricity, Revisited](https://dl.acm.org/citation.cfm?id=3290330), Toro et al., POPL 2019~~
 * [Graduality and Parametricity: Together Again for the First Time](https://maxsnew.com/docs/graduality-parametricity.pdf), New, Jamner, and Ahmed. POPL 2020.
 * [Polymorphic Gradual Typing with Holes](http://jssst.or.jp/files/user/taikai/2020/PPL/ppl3-4.pdf) by Jaebyeog Kim and Eijiro Sumii
