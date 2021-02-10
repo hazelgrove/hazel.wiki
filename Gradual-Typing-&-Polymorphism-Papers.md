@@ -16,7 +16,7 @@ This paper shows a declarative and algorithmic higher-rank predicative polymorph
 
 * [A Mechnical Formalization of Higher-Ranked Polymorphic Type Inference](https://people.cs.kuleuven.be/~tom.schrijvers/portfolio/icfp2019b.html), Jinxu et al, ICFP 2019.
 
-Uses a different algorithm based on worklists for implementing the DK algorithm (from the paper above). Claims that this makes proofs simpler, and it may be a more straightforward implementation technique as well.
+Uses a different algorithm based on worklists for implementing the DK system (from the paper above). Claims that this makes proofs simpler, and it may be a more straightforward implementation technique as well.
 
 * [Consistent Subtyping for All](https://i.cs.hku.hk/~bruno/papers/gradual-esop18.pdf), Xie et al., ESOP 2018
 
