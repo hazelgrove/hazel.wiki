@@ -22,3 +22,37 @@
 
 # Patterns
  * Don't put `_` wildcards at the end of patterns. This makes it difficult for the exhaustiveness checker to help us see where we need to add new cases when we add a new constructor to the datatype. Use multiple partial matches, like `(Sum(_, _), _)` instead.
+
+# Let Syntax
+ * If you find yourself "failing in an obvious manner" with nested switch statements, you should prefer expressing this more concisely with let-syntax (typically, this is defined when the underlying module is a Monad, but you don't need to "understand" Monads to use let-syntax).
+
+ Example:
+
+```reasonml
+  switch (maybe_something) {
+  | None => None
+  | Some(x) => switch (maybe_y(x)) {
+    | None => None
+    | Some(y) => Some(y + 5)
+    }
+  }
+```
+
+=>
+
+```reasonml
+open OptUtil; // here we define a Monad instance for option
+let* x = maybe_something;
+let+ y = maybe_y(x);
+y + 5
+```
+
+These two snippets of code are equivalent.
+
+The `let*` desugars into a call to the `bind` (semantically, `flatMap`) function. `let+` desugars into a `map` function. This means the above code desugars into:
+
+```reasonml
+OptUtil.bind(maybe_something, x => {
+  OptUtil.map(maybe_y(x), y => y + 5)
+})
+```
