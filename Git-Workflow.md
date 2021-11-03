@@ -3,7 +3,7 @@ The Hazel codebase is often undergoing multiple concurrent large refactorings. T
 This system requires some discipline in order to work reasonably. You should aim to synchronize your branch with `dev` not only frequently, but also such that `dev` can **always build** with **no regressions in functionality**. Your feature does not need to be complete to be merged into `dev`.
 
 ## Starting a project
-Create a new branch off of `dev` with your project name. Push your branch to GitHub and open a pull request from your branch into `dev`. The pull request provides a convenient place for other contributors to monitor and provide early feedback on your code.
+Create a new branch off of `dev` with your project name **all lowercase** (Git on Windows/Mac doesn't deal well with uppercase). Push your branch to GitHub and open a pull request from your branch into `dev`. The pull request provides a convenient place for other contributors to monitor and provide early feedback on your code.
 
 ## When you get back to work
 Pull the latest changes on `dev` from GitHub and merge them into your branch. Prioritize resolving merge conflicts.
