@@ -35,3 +35,7 @@ This paper shows that by modifying the syntax of System F+extistentials to make 
 * [Polymorphic Gradual Typing with Holes](http://jssst.or.jp/files/user/taikai/2020/PPL/ppl3-4.pdf) by Jaebyeog Kim and Eijiro Sumii
 
 This paper extends the idea of  Typed holes with Explicit Polymorphism through PolyG^v and Hazel. Major considerations: (1) Unspecified formal type parameters are assigned a fresh type variable X' for the type forall X'. A, (2) Term syntax is extended with \Lambda <hole>.M so incomplete programs with explicit type instantiation don't reduce, (3) Programs M containing unbound term or type variables by putting them inside holes and giving them different type environments. The combined language is elaborated into a cast calculus similar to the above paper and progress and preservation is proven. Future work: Considering edit actions -- they note that a challenge is environments around non-empty holes which are assumed as oracles in the paper.
+
+* [Plausible Sealing for Gradual Parametricity](https://lirias.kuleuven.be/retrieve/660297) by Elizabeth Labrada, Matias Toro, Eric Tanter, and Dominique Devriese
+
+Introduces the idea of a maybeSealed to address both graduality and parametricity together.
