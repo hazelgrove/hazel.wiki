@@ -41,7 +41,7 @@
 =>
 
 ```reasonml
-open OptUtil; // here we define a Monad instance for option
+open OptUtil.Syntax; // here we define a Monad instance for option
 let* x = maybe_something;
 let+ y = maybe_y(x);
 y + 5
