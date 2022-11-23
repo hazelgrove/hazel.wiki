@@ -4,6 +4,9 @@
 # Functions
  * Only use the anonymous argument form (`fun | pat => exp ...`) when there is exactly one input to the function. Otherwise, name all of the arguments and then `switch` on the intended argument, even if it happens to be the last one in the argument list.
 
+# Exceptions
+ * Avoid using functions that throw a generic exception like `Not_found`. Often, there is an alternative version of the function that returns an option type or default value (where you can even raise a more searchable exception using `failwith`).
+
 # Type Definitions
  * Each type should have its own module, even if it is small.
  * Whenever possible, place `[@deriving sexp]` on type definitions, which will [automatically derive sexp serializers](https://github.com/janestreet/ppx_sexp_conv). This will generally require an `open Sexplib.Std` at the top of your module to open the standard sexp serializers for base types like `string` and `int`.
