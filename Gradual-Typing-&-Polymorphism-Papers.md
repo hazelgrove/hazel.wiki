@@ -14,6 +14,8 @@ This paper develops System F_G a gradually typed system F. And proves that Syste
 
 This paper shows a declarative and algorithmic higher-rank predicative polymorphic language with bidirectional typing that is sound, complete, and simple. Type checking and synthesis judgements are standard -- there's also a separate type application judgement. Completeness and soundness are subject to beta-eta equality. Type annotations are needed only on bindings of polymorphic type. Substitution: We can freely inline let-bindings and analysis and synthesis doesn't change. Inverse Substitution: We can extract any subterm to a let-binding if we add an annotation. Annotation Removal: so we can still not require annotations for some of the let-bindings. The algorithmic type system takes the rules that guess the types and create existential type variables -- not quite unification variables; uses ordered algorithmic contexts. Context extension governs the idea that we only add information to contexts. Judgements are only added.
 
+  * https://github.com/Crazycolorz5/bipolygradtypes
+
 * [A Mechnical Formalization of Higher-Ranked Polymorphic Type Inference](https://people.cs.kuleuven.be/~tom.schrijvers/portfolio/icfp2019b.html), Jinxu et al, ICFP 2019.
 
 Uses a different algorithm based on worklists for implementing the DK system (from the paper above). Claims that this makes proofs simpler, and it may be a more straightforward implementation technique as well.
