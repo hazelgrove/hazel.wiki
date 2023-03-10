@@ -1,3 +1,4 @@
+```
 <exp> ::=
 | <bool>
 | <integer>
@@ -71,3 +72,4 @@
 | <typ> {"," <typ>}
 
 <typ-constructor-def> := <constructor> | <constructor "(" <typ> ")"
+```
