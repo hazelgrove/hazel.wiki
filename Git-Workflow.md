@@ -3,10 +3,17 @@ The Hazel codebase is often undergoing multiple concurrent large refactorings. T
 This system requires some discipline in order to work reasonably. You should aim to synchronize your branch with `dev` not only frequently, but also such that `dev` can **always build** with **no regressions in functionality**. Your feature does not need to be complete to be merged into `dev`. The only exception here are starter projects, which we will generally only merge into `dev` when complete. However, you should keep your starter project branch up to date with changes in `dev` as soon as they occur.
 
 ## Starting a project
-Create a new branch off of `dev` with your project name **all lowercase** (Git on Windows/Mac doesn't deal well with uppercase). Push your branch to GitHub and open a pull request from your branch into `dev`. The pull request provides a convenient place for other contributors to monitor and provide early feedback on your code.
+Create a new branch off of `dev` with your project name **all lowercase** (Git on Windows/Mac doesn't deal well with uppercase). Push your branch to GitHub and open a pull request (PR) from your branch into `dev`. The pull request provides a convenient place for other contributors to monitor and provide early feedback on your code. You should mark the PR as draft (in the right sidebar under the list of possible reviewers), and when it is ready for review you can click the `Ready for review` button at the bottom of the PR page.
 
 ## When you get back to work
 Pull the latest changes on `dev` from GitHub and merge them into your branch. Prioritize resolving merge conflicts.
+
+```
+git checkout dev
+git pull
+git checkout <your branch>
+git merge dev
+```
 
 Do **not** rebase onto `dev` -- rebasing deletes your existing commits and replaces them with new ones, which screws with any existing feedback on your pull request.
 
@@ -21,7 +28,7 @@ It's easy to let merges into `dev` blow up in size in the name of preserving bui
     1. stash your current changes that depend on the refactor
     2. perform the refactor, commit and merge to `dev`
     3. unstash your changes and proceed
-* If you are add a new variant to a datatype and it will take a long time to finish the refactoring, first commit and merge to `dev` a set of changes that adds the variant to all relevant case expressions with `failwith("unimplemented")` before you being commit any actual implementation.
+* If you are add a new variant to a datatype and it will take a long time to finish the refactoring, first commit and merge to `dev` a set of changes that adds the variant to all relevant case expressions with `failwith("unimplemented")` before you begin to commit any actual implementation.
 * If you are aware that your changes may lead to difficult-to-resolve merge conflicts with the changes of another contributor, reach out to that person directly and communicate about how you may better synchronize your work.
 * Comment out code that doesn't work (only if the other strategies aren't suitable).
 
