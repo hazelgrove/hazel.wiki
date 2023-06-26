@@ -22,7 +22,7 @@ git merge dev
 Do **not** rebase onto `dev` -- rebasing deletes your existing commits and replaces them with new ones, which screws with any existing feedback on your pull request.
 
 ## Before you commit to your branch
-Make sure you have followed the [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide).
+Make sure you have followed the [Code Style Guide](https://github.com/hazelgrove/hazel/wiki/Code-Style-Guide). Also make sure you have run `make dev` such that no reformatting is needed (any remaining autoformatting will break the GitHub Actions build).
 
 ## After you commit to your branch
 Consider whether you could merge your latest changes into `dev`. If not, prioritize getting your branch into a state suitable for merging into `dev`.
