@@ -7,6 +7,8 @@ Create a new branch off of `dev` with your project name **all lowercase** (Git o
 
 The PR will update automatically as you push to your branch, so you don't need to wait until the PR is ready before creating it!
 
+If you are working on something for which there is a corresponding issue, you can link the PR to the issue from the right sidebar. Generally, the Issue tracker should be used for discussing the issue abstractly, and the PR can be used for all discussion related to the solution approach. When in doubt, use the PR for discussion.
+
 ## When you get back to work
 Pull the latest changes on `dev` from GitHub and merge them into your branch. Prioritize resolving merge conflicts.
 
