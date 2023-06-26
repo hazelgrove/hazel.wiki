@@ -5,6 +5,8 @@ This system requires some discipline in order to work reasonably. You should aim
 ## Starting a project
 Create a new branch off of `dev` with your project name **all lowercase** (Git on Windows/Mac doesn't deal well with uppercase). Push your branch to GitHub and open a pull request (PR) from your branch into `dev`. The pull request provides a convenient place for other contributors to monitor and provide early feedback on your code. You should mark the PR as draft (in the right sidebar under the list of possible reviewers), and when it is ready for review you can click the `Ready for review` button at the bottom of the PR page.
 
+The PR will update automatically as you push to your branch, so you don't need to wait until the PR is ready before creating it!
+
 ## When you get back to work
 Pull the latest changes on `dev` from GitHub and merge them into your branch. Prioritize resolving merge conflicts.
 
