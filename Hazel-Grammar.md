@@ -29,15 +29,17 @@
 <variable> :== := regexp("^[a-z][A-Za-z0-9_]*$")
 <bool> ::= "true" | "false"
 <integer> :== regexp("^[0-9_]*$")
-<float> :== regexp("^[0-9]*\\.[0-9]*$")
+<float> :== regexp("^[0-9]*\\.[0-9]*$") (needs updating)
 <string> :== := regexp("^\".*\"")
 
 
 <unary-op> ::= "-" | "!"
+<binary-op-bool> ::= "&&" | "\/"
 <binary-op-int> ::= "+" | "-" | "*" | "\" | "<" | ">" | "<=" | ">=" | "==" | "!="
 <binary-op-float> ::= "+." | "-." | "*." | "\." | "<." | ">." | "<=." | ">=." | "==." | "!=."
-<binary-op-string> ::= "$==" | "@"
-<binary-op> ::= <binary-op-int> | <binary-op-float> | <binary-op-string>
+<binary-op-string> ::= "$==" | "++"
+<binary-op-list> ::= "@"
+<binary-op> ::= <binary-op-bool> | <binary-op-int> | <binary-op-float> | <binary-op-string> | <binary-op-list>
 
 <pat> ::=
 | <bool>
