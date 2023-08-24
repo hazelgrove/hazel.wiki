@@ -30,13 +30,13 @@
 <bool> ::= "true" | "false"
 <integer> :== regexp("^[0-9_]*$")
 <float> :== regexp("^[0-9]*\\.[0-9]*$") (needs updating)
-<string> :== := regexp("^\".*\"")
+<string> :== := regexp("^\"[^\"]*\"$")
 
 
 <unary-op> ::= "-" | "!"
 <binary-op-bool> ::= "&&" | "\/"
-<binary-op-int> ::= "+" | "-" | "*" | "\" | "<" | ">" | "<=" | ">=" | "==" | "!="
-<binary-op-float> ::= "+." | "-." | "*." | "\." | "<." | ">." | "<=." | ">=." | "==." | "!=."
+<binary-op-int> ::= "+" | "-" | "*" | "/" | "<" | ">" | "<=" | ">=" | "==" | "!="
+<binary-op-float> ::= "+." | "-." | "*." | "/." | "<." | ">." | "<=." | ">=." | "==." | "!=."
 <binary-op-string> ::= "$==" | "++"
 <binary-op-list> ::= "@"
 <binary-op> ::= <binary-op-bool> | <binary-op-int> | <binary-op-float> | <binary-op-string> | <binary-op-list>
@@ -72,5 +72,5 @@
 | <typ> "->" <typ>
 | <typ> {"," <typ>}
 
-<typ-constructor-def> := <constructor> | <constructor "(" <typ> ")"
+<typ-constructor-def> ::= <constructor> | <constructor "(" <typ> ")"
 ```
