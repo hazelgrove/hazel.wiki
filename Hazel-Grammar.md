@@ -5,8 +5,8 @@
 | <float>
 | <string>
 | <variable>
-| "triv"
-| "nil"
+| "()"
+| "[]"
 | "?"
 | <constructor>
 | <constructor>"(" <exp> ")"
@@ -33,10 +33,10 @@
 <string> :== := regexp("^\".*\"")
 
 
-<unary-op> ::= "-"
-<binary-op-int> ::= "+" | "-" | "*" | "\" | "<" | ">" | "<=" | ">=" | "=="
-<binary-op-float> ::= "+." | "-." | "*." | "\." | "<." | ">." | "<=." | ">=." | "==."
-<binary-op-string> ::= "$=="
+<unary-op> ::= "-" | "!"
+<binary-op-int> ::= "+" | "-" | "*" | "\" | "<" | ">" | "<=" | ">=" | "==" | "!="
+<binary-op-float> ::= "+." | "-." | "*." | "\." | "<." | ">." | "<=." | ">=." | "==." | "!=."
+<binary-op-string> ::= "$==" | "@"
 <binary-op> ::= <binary-op-int> | <binary-op-float> | <binary-op-string>
 
 <pat> ::=
@@ -45,9 +45,8 @@
 | <float>
 | <string>
 | <variable>
-| "triv"
-| "nil"
-| "?"
+| "()"
+| "[]"
 | <constructor>
 | <constructor>"(" <pat> ")"
 | "(" <pat> ")"
