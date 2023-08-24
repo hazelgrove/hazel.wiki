@@ -17,7 +17,7 @@
 | <unary-op> <exp>
 | <exp> <binary-op> <exp>
 | <exp>"("<exp>")"
-| "let" <pat> "=" <exp> "in" <exp>
+| "let" <pat> (":" <typ>)? "=" <exp> "in" <exp>
 | "if" <exp> "then" <exp> "else" <exp>
 | "case" <exp> {"|" <pat> "=>" <exp>} "end"
 | <exp> ";" <exp>
