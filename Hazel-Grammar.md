@@ -65,7 +65,7 @@
 | "Bool"
 | "String"
 | <type-variable>
-| <typ-constructor-def> "+" <typ-constructor-def>
+| <typ-constructor-def> ("+" <typ-constructor-def>)+
 | "?"
 | "(" <typ> ")"
 | "[" <typ> "]"
