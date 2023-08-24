@@ -59,7 +59,7 @@
 | <pat> ":" <typ>
 
 <typ> ::=
-| "Unit"
+| "()"
 | "Int"
 | "Float"
 | "Bool"
