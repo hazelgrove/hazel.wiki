@@ -9,13 +9,10 @@
 
 # Type Definitions
  * Each type should have its own module, even if it is small.
- * Whenever possible, place `[@deriving sexp]` on type definitions, which will [automatically derive sexp serializers](https://github.com/janestreet/ppx_sexp_conv). This will generally require an `open Sexplib.Std` at the top of your module to open the standard sexp serializers for base types like `string` and `int`.
- * List the preferred variable prefixes with a comment of the form `/* Variable: <preferred> */` before the type definition.
+ * Whenever possible, place `[@deriving (show({with_path: false}), sexp, yojson]` on type definitions, which will [automatically derive serializers](https://github.com/ocaml-ppx/ppx_deriving). This will generally require an `open Sexplib.Std` at the top of your module to open the standard sexp serializers for base types like `string` and `int`.
 
 # Modules
- * Each module should have its own `.re` file.
- * Each module should have a corresponding signature (`.rei`) file if there are any top-level local definitions.
- * Local definitions should be fully type annotated.
+ * Each module should have its own `.re` file unless there is a good reason not to do that. (It simply being small is not a good reason.)
  * Use `open` sparingly, and as narrowly as possible. Prefer using type annotations so that type inference can discover which constructor you mean from context.
 
 # Expressions
@@ -24,7 +21,7 @@
  * When working with something that has functional state, use the same variable name every time the state updates. For example, use `u_gen` for all `MetaVarGen.t` values rather than `u_gen`, `u_gen'`, etc. This ensures that you do not accidentally use a stale state.
 
 # Patterns
- * Don't put `_` wildcards at the end of patterns. This makes it difficult for the exhaustiveness checker to help us see where we need to add new cases when we add a new constructor to the datatype. Use multiple partial matches, like `(Sum(_, _), _)` instead.
+ * Don't put `_` wildcards at the end of `switch` expressions. This makes it difficult for the exhaustiveness checker to help us see where we need to add new cases when we add a new constructor to the datatype. Use multiple partial matches, like `(Sum(_, _), _)` instead.
 
 # Let Syntax
  * If you find yourself "failing in an obvious manner" with nested switch statements, you should prefer expressing this more concisely with let-syntax (typically, this is defined when the underlying module is a Monad, but you don't need to "understand" Monads to use let-syntax).
